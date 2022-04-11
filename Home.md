@@ -9,6 +9,6 @@ Go to youtube.com
 
 After, the js library is loaded
 
-You can push the button** All Win** and **five window** appear.
+You can push the button **All Win** and **five window** appear.
 
 You can change the option on each window who manage each one something on the page.
