@@ -17,3 +17,16 @@ The `class TagText` manage all the main function who manage the DOM.
 ```
     
 Like the function **tag** who gives a new background color and a new font size to the element **elem** selected.
+
+```javascript
+    addbuttexecallgroup(textb, gr, ...exe){
+		var box = document.getElementsByClassName(this.classbox)[0];
+		box.innerHTML += '<input type="button" class="' + this.classbox +
+                '_butt_' + gr + '" value="' + textb + '" onclick="new TagText().exec_ALL(' + exe.join(',') + ');"/>';
+
+	}
+```
+
+Or like the function `addbuttexecallgroup` who is very used , because it creates a new button on the window created by `TagText`.
+
+Withe TagText, you can create many **windows** like a windows application, and add them _**some components**_ like a **button** (show below), textbox, and ...
