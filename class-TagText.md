@@ -18,7 +18,7 @@ The `class TagText` manage all the main function who manage the DOM.
 
 ```
     
-The **tagText class** is in the **sdk.js** files.
+The **tagText class** is in the [**sdk.js**](https://github.com/regismeyssonnier/AJS-library/blob/main/sdk.js) files.
 
 Like the function **tag** who gives a new background color and a new font size to the element **elem** selected.
 
