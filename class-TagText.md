@@ -35,6 +35,6 @@ Or like the function `addbuttexecallgroup` who is very used , because it creates
 
 ## 2. Managing components
 
-Withe TagText, you can create many **windows** like a windows application, and add them _**some components**_ like a **button** (show below), textbox, and ...
+With TagText, you can create many **windows** like a windows application, and add them _**some components**_ like a **button** (show below), textbox, and ...
 
 Many _**predefined windows**_ exist, to manage the debugging with a **console**, search the image, give the hour, manage the **video option**, and other functionnality include in the [**youtube.js**](https://github.com/regismeyssonnier/AJS-library/blob/main/youtube.js) files .
