@@ -31,7 +31,7 @@ Like the function **tag** who gives a new background color and a new font size t
 
 Or like the function `addbuttexecallgroup` who is very used , because it creates a new button on the window created by `TagText`.
 
-## 2. Managing component
+## 2. Managing components
 
 Withe TagText, you can create many **windows** like a windows application, and add them _**some components**_ like a **button** (show below), textbox, and ...
 
