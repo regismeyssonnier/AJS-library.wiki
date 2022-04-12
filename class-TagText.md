@@ -31,4 +31,4 @@ Or like the function `addbuttexecallgroup` who is very used , because it creates
 
 Withe TagText, you can create many **windows** like a windows application, and add them _**some components**_ like a **button** (show below), textbox, and ...
 
-Many _**predefined windows**_ exist, to manage the debugging with a **console**, search the image, give the hour, manage the **video option**, and other functionnality .
+Many _**predefined windows**_ exist, to manage the debugging with a **console**, search the image, give the hour, manage the **video option**, and other functionnality include in the **youtube.js** files .
